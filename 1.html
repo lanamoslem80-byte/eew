@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="name"></h1>
+    <h2 id="age"></h2>
+    <h3 id="result1"></h3>
+    <h3 id="result2"></h3>
+</body>
+<script>
+    var name = "lana";
+    var age = 20;
+    document.getElementById("name").innerHTML = `name: ${name}`;
+    document.getElementById("age").innerHTML = `age: ${age}`;
+    console.log(name);
+    console.log(age);
+    var result1 = 40;
+
+    if (result1 >= 50) {
+        console.log(result1 + " " + name + " Passed");
+        document.getElementById("result1").innerHTML = `result1: ${result1} ${name} Passed`;
+    } else {
+        console.log(result1 + " " + name + " Failed");
+        document.getElementById("result1").innerHTML = `result1: ${result1} ${name} Failed`;
+    }
+    var result2 = 90;
+
+    if (result2 >= 50) {
+        console.log(result2 + " " + name + " Passed");
+        document.getElementById("result2").innerHTML = `result2: ${result2} ${name} Passed`;
+    } else {
+        console.log(result2 + " " + name + " Failed");
+        document.getElementById("result2").innerHTML = `result2: ${result2} ${name} Failed`;
+    }
+</script>
+
+</html>

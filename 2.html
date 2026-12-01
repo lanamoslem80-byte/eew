@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h3>name</h3>
+    <input type="text" id="name">
+    <button id="a">اضافة</button>
+    <div id="arr"></div>
+</body>
+<script>
+    var arr = [];
+    document.getElementById("a").addEventListener("click", function () {
+        var name = document.getElementById("name").value;
+        
+         if (name === "") return; // عدم الاضافة اذا الحقل فارغ
+            arr.push(name);
+            document.getElementById("name").value = ", ";         
+            var aa = " ";
+            for (let i = 0; i < arr.length; i++) {
+                aa += arr[i];
+            }
+            document.getElementById("arr").innerHTML= aa;
+    })
+</script>
+
+</html>
